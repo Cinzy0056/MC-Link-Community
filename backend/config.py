@@ -6,7 +6,7 @@ DB_CONFIG = {
     'host': os.getenv('MYSQL_HOST', 'localhost'),
     'port': int(os.getenv('MYSQL_PORT', 3306)),
     'user': os.getenv('MYSQL_USER', 'cinzy'),
-    'password': os.getenv('MYSQL_PASSWORD', '123456'),
+    'password': os.getenv('MYSQL_PASSWORD', ''),
     'database': os.getenv('MYSQL_DATABASE', 'minecraft_link'),
     'charset': 'utf8mb4',
     'autocommit': True,
