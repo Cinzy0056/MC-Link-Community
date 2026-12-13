@@ -1,0 +1,14 @@
+:root {
+  --mc-cyan: #17a398;
+  --mc-deep: #0b5c57;
+  --mc-ink: #123b3a;
+  --mint: #f2f8f7;
+  --surface: #ffffff;
+  --grass: #7cb342;
+  --dirt: #8d6e63;
+  --text: #1f2d2d;
+  --text-2: #5a6b6b;
+  --border: #d7e5e3;
+  --shadow: 0 4px 12px rgba(9, 74, 70, 0.15);
+  --shadow-hover: 0 8px 22px rgba(9, 74, 70, 0.24);
+}
